@@ -6,6 +6,12 @@
 
 **The Lamplighter's Last Night** — a point-and-click lighthouse tale. Storm night at Gull Rock lighthouse: the great lamp is dark, the ship *Albatross* is coming through the black water, and old Keeper Maren has gone quiet by the stove. Oil the lamp, bribe her cat Bramble with a fish to reach the key, unlock the drawer for the flint, and light the lamp before the ship reaches the rocks. Maren remembers what you did — feed her cat and she will never forget it.
 
+## Screenshots
+
+![Start](screenshots/1-start.jpg)
+![Gameplay](screenshots/2-play.jpg)
+![Ending](screenshots/3-end.jpg)
+
 ## Run it
 
 ```sh
